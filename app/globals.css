@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1b1464;
+  --teal: #64c8c8;
+  --gold: #f9a825;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(ellipse at top, #2a1f80 0%, #1b1464 40%, #0d0a3a 100%);
+  min-height: 100vh;
+  color: white;
+}
